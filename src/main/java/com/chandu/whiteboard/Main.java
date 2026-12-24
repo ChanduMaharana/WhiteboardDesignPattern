@@ -7,11 +7,14 @@ public class Main {
         WhiteboardRegistry registry = new WhiteboardRegistry();
 
         Plugin helloPlugin = new HelloPlugin();
+        Plugin loggingPlugin = new LoggingPlugin();
 
         registry.register(helloPlugin);
+        registry.register(loggingPlugin);
 
         registry.executeAll();
 
         registry.unregister(helloPlugin);
+        registry.unregister(loggingPlugin);
     }
 }
